@@ -1,0 +1,5 @@
+{
+  "operation": "reflect y -> 1-y, restore physical grip labels before solving",
+  "source_sha256": "5f221c351ef17643c0f6c5a32123fbc4e062a8ec2a048feb16c69b72824604c4",
+  "mesh_sha256": "fb1529107036dddcc61bf633b8f964fbbd4c3e50da0ef78617c12af1500e821f"
+}

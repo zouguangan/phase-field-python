@@ -1,0 +1,160 @@
+{
+  "fracture_q3/2d_opening": {
+    "steps": 55,
+    "peak_force": 0.05667544517948224,
+    "final_fracture_energy": 0.002212753688135745
+  },
+  "fracture_q3/2d_mixed": {
+    "steps": 50,
+    "peak_force": 0.04653403741046432,
+    "final_fracture_energy": 0.002420306249775124
+  },
+  "fracture_q3/3d_opening": {
+    "steps": 60,
+    "peak_force": 0.006791644263127939,
+    "final_fracture_energy": 0.0002656341670172931
+  },
+  "fracture_q3/3d_mixed": {
+    "steps": 50,
+    "peak_force": 0.005578621796346899,
+    "final_fracture_energy": 0.000285431524102356
+  },
+  "obstacle_fracture/2d_control": {
+    "steps": 25,
+    "peak_force": 0.043436176462455116,
+    "final_fracture_energy": 0.00221217155503161
+  },
+  "obstacle_fracture/2d_circle": {
+    "steps": 30,
+    "peak_force": 0.058094990824988514,
+    "final_fracture_energy": 0.003371288566313267
+  },
+  "obstacle_fracture/2d_circle_lower_opening": {
+    "steps": 33,
+    "peak_force": 0.07352621687615185,
+    "final_fracture_energy": 0.003624993095391389
+  },
+  "obstacle_fracture/3d_control": {
+    "steps": 35,
+    "peak_force": 0.04375107456144892,
+    "final_fracture_energy": 0.002257226520540797
+  },
+  "obstacle_fracture/3d_sphere": {
+    "steps": 25,
+    "peak_force": 0.049503866951585186,
+    "final_fracture_energy": 0.003096307922368661
+  },
+  "obstacle_fracture/3d_sphere_opening": {
+    "steps": 39,
+    "peak_force": 0.06072523919247494,
+    "final_fracture_energy": 0.003138122517422305
+  },
+  "dg_verified/2d": {
+    "steps": 20,
+    "initial_energy": 0.02562321155303455,
+    "final_energy": 0.002553305825694933,
+    "peak_jump": 0.0005256479579847704,
+    "max_residual": 4.067972625125732e-16
+  },
+  "dg_verified/3d": {
+    "steps": 20,
+    "initial_energy": 0.01743933333333316,
+    "final_energy": 0.001175981267490616,
+    "peak_jump": 0.0002492422981622521,
+    "max_residual": 2.0643209364124e-16
+  },
+  "dg_verified/2d_no_lifting": {
+    "steps": 4,
+    "initial_energy": 0.02562321155303455,
+    "final_energy": 0.009557957085405586,
+    "peak_jump": 0.001016716638998924,
+    "max_residual": 0.0007977927566591107
+  },
+  "dg_verified/3d_no_lifting": {
+    "steps": 4,
+    "initial_energy": 0.01743933333333316,
+    "final_energy": 0.007562338229878373,
+    "peak_jump": 0.0005180825317993913,
+    "max_residual": 0.0008445238928973401
+  },
+  "coupled_accuracy/space_N5": {
+    "N": 5.0,
+    "steps": 1.0,
+    "u_L2": 0.0006311371003104506,
+    "phi_L2": 0.001284439028286299,
+    "q_L2": 0.007436161426059893,
+    "u_DG": 0.035932465202042393,
+    "phi_DG": 0.055575395863168765
+  },
+  "coupled_accuracy/space_N10": {
+    "N": 10.0,
+    "steps": 1.0,
+    "u_L2": 0.0001525262875535691,
+    "phi_L2": 0.00037084906166352945,
+    "q_L2": 0.002890025171245104,
+    "u_DG": 0.017880139752185466,
+    "phi_DG": 0.03185752479346726
+  },
+  "coupled_accuracy/space_N20": {
+    "N": 20.0,
+    "steps": 1.0,
+    "u_L2": 3.74954823726176e-05,
+    "phi_L2": 0.00011524266798430076,
+    "q_L2": 0.0012889146666807349,
+    "u_DG": 0.008913455963420296,
+    "phi_DG": 0.01912574098188288
+  },
+  "coupled_accuracy/space_N40": {
+    "N": 40.0,
+    "steps": 1.0,
+    "u_L2": 9.331696384714724e-06,
+    "phi_L2": 3.219790848256779e-05,
+    "q_L2": 0.0006267251962025865,
+    "u_DG": 0.004453689385566042,
+    "phi_DG": 0.01050517858748416
+  },
+  "coupled_accuracy/space_N80": {
+    "N": 80.0,
+    "steps": 1.0,
+    "u_L2": 2.3308260862360746e-06,
+    "phi_L2": 8.330102362596784e-06,
+    "q_L2": 0.00031229268703990824,
+    "u_DG": 0.0022266614775632194,
+    "phi_DG": 0.005408948864410069
+  },
+  "temporal_exact/steps10": {
+    "N": 4.0,
+    "steps": 10.0,
+    "u_L2": 1.0749082123211153e-06,
+    "phi_L2": 6.598935905889577e-05,
+    "q_L2": 5.978097244647583e-06
+  },
+  "temporal_exact/steps20": {
+    "N": 4.0,
+    "steps": 20.0,
+    "u_L2": 2.580187346549435e-07,
+    "phi_L2": 1.80231156088147e-05,
+    "q_L2": 1.4747850210169987e-06
+  },
+  "temporal_exact/steps40": {
+    "N": 4.0,
+    "steps": 40.0,
+    "u_L2": 6.321623870979609e-08,
+    "phi_L2": 4.690262724926826e-06,
+    "q_L2": 3.667908431441702e-07
+  },
+  "temporal_exact/steps80": {
+    "N": 4.0,
+    "steps": 80.0,
+    "u_L2": 1.5646917175415032e-08,
+    "phi_L2": 1.1952502386917842e-06,
+    "q_L2": 9.148308529590571e-08
+  },
+  "temporal_exact/steps160": {
+    "N": 4.0,
+    "steps": 160.0,
+    "u_L2": 3.892368362472429e-09,
+    "phi_L2": 3.016250370080442e-07,
+    "q_L2": 2.2845087696117175e-08
+  }
+}
